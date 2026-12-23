@@ -1,7 +1,8 @@
 # ApexClient (1.21.11)
 
 The most powerful client
-Hơn 80 tính năng. Không bị phát hiện. Được phát triển dành riêng cho KingSMP.
+Hơn 80 tính năng. 
+Không bị phát hiện, Được phát triển dành riêng cho KingSMP.
 
 ---
 
